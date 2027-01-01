@@ -7,7 +7,7 @@ SCHEMA_PATH = BASE_DIR / "schema.sql"
 
 
 def create_database():
-    schema = SCHEMA_PATH.read_text(endcoding="utf-8")
+    schema = SCHEMA_PATH.read_text(encoding="utf-8")
     conn = sqlite3.connect(DB_PATH)
     conn.executescript(schema)
     conn.commit()
