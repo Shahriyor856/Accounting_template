@@ -6,7 +6,7 @@ CREATE TABLE
         name TEXT NOT NULL UNIQUE,
         type TEXT NOT NULL CHECK (
             type IN (
-                'Assets',
+                'Asset',
                 'Liability',
                 'Equity',
                 'Revenue',
